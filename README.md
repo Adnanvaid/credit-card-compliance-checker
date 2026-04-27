@@ -4,4 +4,4 @@ A simple ML-powered web app that predicts whether a credit card product is compl
 
 # Run Locally
 -- pip install -r requirements.txt
--- uvicorn app:app --reload
+-- streamlit run frontend.py
